@@ -24,16 +24,6 @@ Execute the necessary commands/batch file for the desired output.
 ## Exercise 1: Basic Directory and File Operations
 
 ---
-## Create a directory named "my-folder"
-
- __COMMAND AND OUTPUT__
-
-<img width="677" height="87" alt="image" src="https://github.com/user-attachments/assets/a7792f2b-e1b4-4d55-97fc-e5422b5b1a88" />
-
-
-
-
-
 ## Create the file hello.txt using echo and redirection
 
  __COMMAND AND OUTPUT__
