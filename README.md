@@ -32,20 +32,6 @@ Execute the necessary commands/batch file for the desired output.
 
 
 
-## Remove the directory "my-folder"
-
-**COMMAND AND OUTPUT**
-
-<img width="717" height="75" alt="image" src="https://github.com/user-attachments/assets/268a39ab-341c-43bf-b9f7-ed6cff8a6ae5" />
-
-
-
-## Create the file Rose.txt
-
-**COMMAND AND OUTPUT**
-
-<img width="766" height="67" alt="image" src="https://github.com/user-attachments/assets/5bc8200e-6269-4d8a-8cf5-07d72614d9ac" />
-
 
 
 ## Create the file hello.txt using echo and redirection
